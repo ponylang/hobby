@@ -13,7 +13,7 @@
   "deps": [
     {
       "locator": "github.com/ponylang/stallion.git",
-      "version": "0.17.0"
+      "version": "c6365a2c55ca01756d903fda520ddb5c1df7fdfb"
     }
   ]
 }
